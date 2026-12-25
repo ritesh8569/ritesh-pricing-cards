@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive SaaS product pricing cards with monthly and yearly billing toggle.">
+  <title>Planify — Simple, transparent pricing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <nav class="nav">
+      <a class="logo" href="#" aria-label="Planify home"><span class="logo-mark">P</span> planify</a>
+      <span class="nav-note">PRICING MADE SIMPLE</span>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">PLANS THAT GROW WITH YOU</p>
+      <h1>Simple pricing.<br><span>Powerful possibilities.</span></h1>
+      <p class="hero-copy">Choose the plan that fits your goals. Upgrade whenever you're ready.</p>
+
+      <div class="billing-wrap" aria-label="Choose billing period">
+        <span class="billing-label">Billing period</span>
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button id="monthly" class="period-button active" type="button" aria-pressed="true">Monthly</button>
+          <button id="yearly" class="period-button" type="button" aria-pressed="false">Yearly <span class="save-tag">SAVE 20%</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="card">
+        <div class="card-top">
+          <div class="plan-icon starter-icon">↗</div>
+          <p class="plan-label">FOR GETTING STARTED</p>
+          <h2>Starter</h2>
+          <p class="plan-description">Everything you need to build a strong start.</p>
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="199" data-yearly="1910">199</span></div>
+          <p class="unit">per month</p>
+        </div>
+        <a class="cta secondary-cta" href="mailto:hello@example.com?subject=Starter%20Plan">Get started <span>→</span></a>
+        <div class="features">
+          <p class="feature-heading">WHAT'S INCLUDED</p>
+          <ul>
+            <li><span>✓</span> 1 workspace</li>
+            <li><span>✓</span> Basic analytics</li>
+            <li><span>✓</span> 5 projects</li>
+            <li><span>✓</span> Email support</li>
+            <li><span>✓</span> 5 GB storage</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card popular-card">
+        <div class="ribbon">MOST POPULAR</div>
+        <div class="card-top">
+          <div class="plan-icon pro-icon">✦</div>
+          <p class="plan-label">FOR GROWING TEAMS</p>
+          <h2>Pro</h2>
+          <p class="plan-description">More power and flexibility for your next big step.</p>
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span></div>
+          <p class="unit">per month</p>
+        </div>
+        <a class="cta primary-cta" href="mailto:hello@example.com?subject=Pro%20Plan">Choose Pro <span>→</span></a>
+        <div class="features">
+          <p class="feature-heading">EVERYTHING IN STARTER, PLUS</p>
+          <ul>
+            <li><span>✓</span> 10 workspaces</li>
+            <li><span>✓</span> Advanced analytics</li>
+            <li><span>✓</span> Unlimited projects</li>
+            <li><span>✓</span> Priority support</li>
+            <li><span>✓</span> 100 GB storage</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="plan-icon team-icon">◎</div>
+          <p class="plan-label">FOR BIGGER AMBITIONS</p>
+          <h2>Team</h2>
+          <p class="plan-description">Collaboration tools for teams doing their best work.</p>
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span></div>
+          <p class="unit">per month</p>
+        </div>
+        <a class="cta secondary-cta" href="mailto:hello@example.com?subject=Team%20Plan">Contact us <span>→</span></a>
+        <div class="features">
+          <p class="feature-heading">EVERYTHING IN PRO, PLUS</p>
+          <ul>
+            <li><span>✓</span> Unlimited workspaces</li>
+            <li><span>✓</span> Team performance reports</li>
+            <li><span>✓</span> Shared project templates</li>
+            <li><span>✓</span> Dedicated support</li>
+            <li><span>✓</span> 1 TB storage</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <p class="footnote">All prices are sample project prices in INR. Yearly billing is paid once per year.</p>
+    <footer class="footer"><span>✦ Built for better work.</span><span>Designed by Ritesh · Project 03</span></footer>
+  </main>
+</body>
+</html>
